@@ -1,0 +1,87 @@
+.product-title {
+   font-family: "Playwrite NO", cursive;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 30px;
+   font-weight: bold;
+}
+
+.grid-products {
+  background-color: rgb(232, 224, 68);
+  padding-left: 3%;
+  padding-right: 3%;
+  display: grid;
+  column-gap: 30px;
+  row-gap: 30px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+@media (min-width: 1200px){
+  .grid-products {
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 1199.9px) and (min-width:700px){
+  .grid-products {
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+ 
+
+@media (max-width: 699.99px) {
+  .grid-products {
+      grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.product-container {
+  background-color: rgb(233, 233, 233);
+  padding-bottom: 10px;
+  border: 1px solid rgb(207, 207, 207);
+  border-radius: 5px;
+  box-shadow: 0px 0px 2px rgb(155, 151, 151);
+}
+
+.product-picture {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  margin-bottom: 5px;
+  background-color: rgb(233, 233, 233);
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.product-name {
+  font-size: 20px;
+  margin-left: 8px;
+  margin-bottom: 10px;
+}
+
+.price-container {
+  display: flex;
+  margin-left: 8px;
+}
+
+.price {
+  font-size: 28px;
+  text-align: top;
+  margin-bottom: 8px;
+}
+
+.price-decimal {
+  font-size: 13px;
+  padding-top: 4px;
+}
+
+.add-to-cart-button {
+  background-color: rgb(232, 224, 68);
+  border: none;
+  padding: 10px 22px;
+  border-radius: 50px;
+  margin-left: 8px;
+  cursor: pointer;
+}

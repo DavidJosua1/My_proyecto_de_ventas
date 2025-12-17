@@ -1,0 +1,87 @@
+
+.shop-header {
+  height: 80px;
+  background-color: rgb(241, 234, 94);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  padding-left: 15px;
+  justify-content: space-between;
+  padding-right: 20px;
+}
+
+.marca-empresa {
+  display: flex;
+  align-items: center;
+}
+
+.logo-picture {
+  width: 60px;
+  height: 60px;
+}
+
+.logo-name {
+  font-family: "Playwrite NO", cursive;
+  font-weight: bold;
+  font-size: 20px;
+  background-color: rgb(241, 234, 94);
+  padding: 11px 10px;
+}
+
+
+.limoshop-search-container {
+  flex: 1;
+  display: flex;
+  margin-left: 40px;
+  margin-right: 40px;
+  max-width: 830px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #98E2C6;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.limoshop-textbox-search {
+  padding: 10px 10px;  
+  flex: 1;
+  width: 0;
+  border: none;
+}
+
+.limoshop-textbox-search::placeholder {
+  color: #00a063;
+}
+
+.search-icon {
+  width: 25px;
+  background-color: white;
+  padding-right: 10px;
+}
+
+.iniciar-sesion-button {
+  background-color: #98E2C6;
+  color:#012f1d;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 100px;
+  cursor: pointer;
+}
+
+.right-header-container {
+  width: 230px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.user-right-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.carrito-icono {
+  font-size: 30px;
+}
